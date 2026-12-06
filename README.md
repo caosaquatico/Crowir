@@ -1,5 +1,5 @@
 # Crowir
-![Descrição da imagem](/image_1c36e43b.jpg)
+![Descrição da imagem](/crowir.jpg)
 
 sistema pra envair e receber comando infra vermelho
 
