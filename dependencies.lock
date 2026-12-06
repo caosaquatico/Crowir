@@ -1,0 +1,50 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+  jorgecis/irremoteidf:
+    component_hash: 16bc7e03ea711fa7118d85803c76d314f0fee78f160f610c337439ac1ecbba68
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32
+    - esp32s2
+    - esp32s3
+    - esp32c2
+    - esp32c3
+    - esp32c5
+    - esp32c6
+    - esp32h2
+    - esp32p4
+    version: 1.0.2
+  m5stack/m5gfx:
+    component_hash: 41da6213540c5ee6428713d2f5f31a56216fe111f84b1595c575c5bf161f8c4e
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.3.1
+  m5stack/m5unified:
+    component_hash: 220a495101cb7cebe4ad297f90306b0ad6bbd120d088cd436993d65c45022abb
+    dependencies:
+    - name: m5stack/m5gfx
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=0.3.1'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.3.1
+direct_dependencies:
+- idf
+- jorgecis/irremoteidf
+- m5stack/m5unified
+manifest_hash: bfe53884de6efa9139f9bf033b49f0be400584be447db36b3da378ab3a2e5312
+target: esp32s3
+version: 3.0.0
