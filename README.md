@@ -1,4 +1,5 @@
 # CrowIR (M5Stack StickS3)
+![Descrição da imagem](/crowir.jpg)
 
 Firmware ESP-IDF para capturar e reproduzir sinais IR pelo StickS3 e por uma interface web. Os códigos gravados continuam no NVS, com suporte aos comandos salvos anteriormente como `Com0`, `Com1` etc.
 
