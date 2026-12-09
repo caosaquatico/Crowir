@@ -1,0 +1,1 @@
+idf_component_register(SRCS "main.c" "main.cpp" "web_service.cpp" INCLUDE_DIRS "." REQUIRES m5unified irremoteidf nvs_flash esp_wifi esp_netif esp_event esp_http_server wpa_supplicant esp_http_client mbedtls)

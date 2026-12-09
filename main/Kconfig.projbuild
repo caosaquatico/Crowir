@@ -1,0 +1,13 @@
+menu "IR hardware"
+
+config IR_RX_GPIO
+    int "IR receiver output GPIO"
+    default 42
+    range 0 48
+
+config IR_TX_GPIO
+    int "IR LED driver GPIO"
+    default 46
+    range 0 48
+
+endmenu
